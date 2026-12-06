@@ -16,7 +16,7 @@
     }
 
     body {
-      background: radial-gradient(circle at 50% 42%, #0c1726 0%, #060c14 75%, #04080e 100%);
+      background: radial-gradient(circle at 50% 45%, #0c1726 0%, #060c14 72%, #04080e 100%);
       color: #ffffff;
       min-height: 100vh;
       display: flex;
@@ -27,92 +27,98 @@
       text-align: center;
     }
 
-    .wrapper {
+    .container {
       width: 100%;
-      max-width: 460px;
+      max-width: 440px;
       display: flex;
       flex-direction: column;
       align-items: center;
       margin: auto 0;
     }
 
-    /* Avatar redondo com bolinha verde online */
-    .avatar-box {
+    /* Foto circular do grupo + indicador verde online */
+    .avatar-wrapper {
       position: relative;
-      width: 118px;
-      height: 118px;
-      margin-bottom: 30px;
+      width: 116px;
+      height: 116px;
+      margin-bottom: 28px;
     }
 
-    .avatar-circle {
+    .avatar-ring {
       width: 100%;
       height: 100%;
       border-radius: 50%;
       overflow: hidden;
-      background: #0f172a;
-      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.55);
+      background: linear-gradient(145deg, #1e293b, #0f172a);
+      border: 2px solid rgba(251, 191, 36, 0.35);
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.6);
       display: flex;
       align-items: center;
       justify-content: center;
     }
 
-    .avatar-circle img {
+    .avatar-ring img {
       width: 100%;
       height: 100%;
       object-fit: cover;
-      transform: scale(1.04); /* Recorta as bordas externas e deixa só o selo redondo */
+      transform: scale(1.04);
     }
 
-    .online-dot {
+    .avatar-fallback {
+      font-size: 46px;
+      line-height: 1;
+    }
+
+    .status-online {
       position: absolute;
       bottom: 4px;
       right: 4px;
       width: 20px;
       height: 20px;
       background-color: #25d366;
-      border: 3px solid #070e17;
+      border: 3px solid #060c14;
       border-radius: 50%;
-      box-shadow: 0 0 12px rgba(37, 211, 102, 0.8);
+      box-shadow: 0 0 12px rgba(37, 211, 102, 0.85);
     }
 
-    /* Título principal */
+    /* Título em 3 linhas idêntico à referência */
     h1 {
-      font-size: clamp(28px, 6.5vw, 36px);
+      font-size: clamp(28px, 6.8vw, 36px);
       font-weight: 900;
       line-height: 1.12;
       text-transform: uppercase;
-      letter-spacing: -0.5px;
-      margin-bottom: 20px;
+      letter-spacing: -0.4px;
+      margin-bottom: 18px;
       color: #ffffff;
     }
 
-    h1 .destaque {
+    h1 .amarelo {
       color: #fbbf24;
     }
 
-    /* Linha de benefícios */
-    .tags-info {
+    /* Selos abaixo do título */
+    .selos {
       display: flex;
       align-items: center;
       justify-content: center;
-      gap: 22px;
+      gap: 24px;
       font-size: 13px;
       font-weight: 800;
-      letter-spacing: 0.6px;
+      letter-spacing: 0.5px;
       text-transform: uppercase;
       color: #f8fafc;
-      margin-bottom: 26px;
+      margin-bottom: 24px;
     }
 
     /* Botão verde estilo pílula com brilho */
-    .btn-grupo {
+    .btn-whatsapp {
       display: inline-flex;
       align-items: center;
       justify-content: center;
       gap: 10px;
       width: 100%;
-      max-width: 420px;
-      padding: 20px 28px;
+      max-width: 410px;
+      padding: 19px 28px;
       background-color: #2dd46b;
       color: #ffffff;
       font-size: 16px;
@@ -121,43 +127,48 @@
       text-transform: uppercase;
       text-decoration: none;
       border-radius: 999px;
-      box-shadow: 0 0 38px rgba(45, 212, 107, 0.35);
+      box-shadow: 0 0 42px rgba(45, 212, 107, 0.38);
       transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
     }
 
-    .btn-grupo:hover {
-      background-color: #25c45f;
+    .btn-whatsapp:hover {
+      background-color: #25c25f;
       transform: translateY(-2px) scale(1.01);
-      box-shadow: 0 0 48px rgba(45, 212, 107, 0.5);
+      box-shadow: 0 0 52px rgba(45, 212, 107, 0.55);
     }
 
-    .btn-grupo span {
+    .btn-whatsapp span {
       text-decoration: underline;
       text-underline-offset: 3px;
       text-decoration-thickness: 2px;
     }
 
-    .btn-grupo svg {
+    .btn-whatsapp svg {
       width: 22px;
       height: 22px;
       fill: currentColor;
       flex-shrink: 0;
     }
 
-    /* Texto abaixo do botão */
-    .subtexto {
+    /* Descrição curta abaixo do botão */
+    .descricao {
       margin-top: 22px;
-      max-width: 390px;
+      max-width: 380px;
       font-size: 15px;
       font-weight: 500;
       line-height: 1.5;
       color: #e2e8f0;
     }
 
-    /* Rodapé discreto */
-    .rodape {
-      margin-top: 36px;
-      max-width: 400px;
+    .descricao strong {
+      font-weight: 700;
+      color: #ffffff;
+    }
+
+    /* Rodapé discreto de segurança e afiliado */
+    .aviso-rodape {
+      margin-top: 38px;
+      max-width: 390px;
       font-size: 11px;
       line-height: 1.45;
       color: #475569;
@@ -168,44 +179,48 @@
 </head>
 <body>
 
-  <main class="wrapper">
-    <!-- Foto do Grupo -->
-    <div class="avatar-box">
-      <div class="avatar-circle">
-        <img src="logo.jpg" alt="Achados do Mestre - Grupo Oficial" onerror="this.style.display='none'" />
+  <main class="container">
+    <!-- Avatar do Grupo -->
+    <div class="avatar-wrapper">
+      <div class="avatar-ring">
+        <img
+          src="logo.jpg"
+          alt="Achados do Mestre | Ofertas"
+          onerror="this.outerHTML='<span class=\'avatar-fallback\'>🎩</span>'"
+        />
       </div>
-      <span class="online-dot" title="Grupo ativo"></span>
+      <span class="status-online" title="Grupo ativo"></span>
     </div>
 
-    <!-- Chamada Principal -->
+    <!-- Título Principal -->
     <h1>
       CHEGA DE PAGAR<br>
-      CARO EM <span class="destaque">TECNOLOGIA,</span><br>
-      <span class="destaque">CASA E MODA!</span>
+      CARO EM <span class="amarelo">CASA,</span><br>
+      <span class="amarelo">TECH &amp; MODA!</span>
     </h1>
 
-    <!-- Selos -->
-    <div class="tags-info">
+    <!-- Destaques -->
+    <div class="selos">
       <span>100% GRATUITO</span>
       <span>LOJAS OFICIAIS</span>
     </div>
 
-    <!-- Botão WhatsApp -->
-    <a href="https://chat.whatsapp.com/JuCVuaVCjak6rQN6pIpIJU" class="btn-grupo" id="btn-entrar">
+    <!-- Botão de Entrada -->
+    <a href="https://chat.whatsapp.com/JuCVuaVCjak6rQN6pIpIJU" class="btn-whatsapp" id="btn-entrar">
       <span>ENTRAR NO GRUPO</span>
       <svg viewBox="0 0 24 24" aria-hidden="true">
-        <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.758.459 3.475 1.331 4.988L2 22l5.188-1.361a9.927 9.927 0 0 0 4.843 1.258h.004c5.515 0 9.968-4.453 9.968-9.969 0-2.663-1.037-5.167-2.921-7.051A9.903 9.903 0 0 0 12.031 2zm5.821 14.274c-.246.693-1.432 1.326-1.988 1.41-.511.076-1.158.108-1.869-.118-.432-.137-.986-.32-1.696-.627-2.984-1.288-4.933-4.293-5.082-4.492-.149-.199-1.214-1.615-1.214-3.081 0-1.466.768-2.187 1.041-2.485.273-.298.596-.373.795-.373.199 0 .398.002.572.01.183.009.429-.07.671.512.248.596.844 2.061.918 2.21.075.149.124.323.025.522-.099.199-.149.323-.298.497-.149.174-.313.389-.447.522-.149.149-.304.311-.131.609.174.298.772 1.274 1.658 2.064 1.139 1.016 2.099 1.331 2.397 1.48.298.149.472.124.646-.075.174-.199.745-.869.944-1.167.199-.298.398-.248.671-.149.273.099 1.738.82 2.036.969.298.149.497.224.572.348.074.124.074.72-.172 1.413z"/>
+        <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.758.459 3.475 1.331 4.988L2 22l5.188-1.361a9.927 9.927 0 0 0 4.843 1.258h.004c5.515 0 9.968-4.453 9.968-9.969 0-2.663-1.037-5.167-2.921-7.051A9.903 9.903 0 0 0 12.031 2zm5.821 14.274c-.246.693-1.432 1.326-1.988 1.41-.511.076-1.158.108-1.869-.118-.432-.137-.986-.32-1.696-.627-2.984-1.288-4.933-4.293-5.082-4.492-.149-.199-1.214-1.615-1.214-3.081 0-1.466.768-2.187 1.041-2.485.273-.298.596-.373.795-.373.199 0 .398.002.572.01.183.009.429-.07.671.512.248.596.844 2.061.918 2.21.075.149.124.323.025.522-.099.199-.149.323-.298.497-.149.174-.313.389-.447.522-.149.149-.304.311-.131.609.174.298.772 1.274 1.658 2.064 1.139 1.016 2.099 1.331 2.397 1.48.298.149.472.124.646-.075.174-.199.745-.869.944-1.167.199-.298.398-.248.671-.149.273.099 1.738.82 2036.969.298.149.497.224.572.348.074.124.074.72-.172 1.413z"/>
       </svg>
     </a>
 
     <!-- Subtítulo -->
-    <p class="subtexto">
-      Receba as melhores promoções de tecnologia, casa, moda e muito mais todos os dias! 🔥
+    <p class="descricao">
+      Receba as melhores promoções de tecnologia, casa, moda e muito mais <strong>todos os dias!</strong> 🔥
     </p>
 
-    <!-- Aviso legal discreto -->
-    <footer class="rodape">
-      Grupo gratuito e silenciado (apenas ofertas verificadas). Nunca chamamos no privado. Como parceiro oficial Amazon, Shopee e Mercado Livre, podemos receber comissões sem custo extra para você.
+    <!-- Rodapé de Segurança -->
+    <footer class="aviso-rodape">
+      Grupo gratuito e silenciado (apenas ofertas verificadas). Nunca chamamos no privado. Como associado da Amazon e parceiro oficial Shopee e Mercado Livre, podemos receber comissões sem custo extra para você.
     </footer>
   </main>
 
