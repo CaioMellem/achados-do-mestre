@@ -175,6 +175,15 @@
     }
   </style>
 
+  <!-- Google Analytics 4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-3YPHHKSTN3"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-3YPHHKSTN3');
+  </script>
+
   <!-- ESPAÇO RESERVADO PARA O PIXEL DO META ADS -->
 </head>
 <body>
@@ -223,6 +232,13 @@
       Grupo gratuito e silenciado (apenas ofertas verificadas). Nunca chamamos no privado. Como associado da Amazon e parceiro oficial Shopee e Mercado Livre, podemos receber comissões sem custo extra para você.
     </footer>
   </main>
+
+  <!-- Evento GA4: clique no botão de entrar no grupo -->
+  <script>
+    document.getElementById('btn-entrar').addEventListener('click', function () {
+      gtag('event', 'clique_entrar_grupo', { transport_type: 'beacon' });
+    });
+  </script>
 
 </body>
 </html>
