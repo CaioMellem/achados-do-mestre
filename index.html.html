@@ -4,14 +4,14 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <title>Achados do Mestre Ofertas | Melhores Promoções do Dia no WhatsApp</title>
-  <meta name="description" content="Entre grátis nos grupos VIP do WhatsApp Achados do Mestre Ofertas e receba as melhores promoções e cupons da Amazon e Mercado Livre." />
+  <title>Ofertas de Moda, Beleza e Saúde | Achados do Mestre Ofertas</title>
+  <meta name="description" content="Entre grátis no grupo VIP de Moda, Beleza e Saúde do Achados do Mestre Ofertas e garanta promoções reais de perfumes, skincare, suplementos, roupas e calçados na Amazon e Mercado Livre." />
   <meta name="theme-color" content="#081D40" />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://achados-do-mestre.vercel.app/" />
-  <meta property="og:title" content="🏆 Top do Dia | Achados do Mestre Ofertas" />
-  <meta property="og:description" content="As maiores quedas de preço de Moda, Casa e Tech reunidas em um só grupo gratuito no WhatsApp." />
-  <meta property="og:image" content="https://achados-do-mestre.vercel.app/foto-top.jpg" />
+  <meta property="og:url" content="https://achados-do-mestre.vercel.app/moda" />
+  <meta property="og:title" content="🔥 Ofertas de Moda, Beleza e Saúde com Super Desconto!" />
+  <meta property="og:description" content="Acesse grátis o grupo VIP do WhatsApp e pegue perfumes, beleza, suplementos e moda com desconto antes que o estoque acabe." />
+  <meta property="og:image" content="https://achados-do-mestre.vercel.app/IMAGEM_PERFUME.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -58,38 +58,90 @@
     .hero-section {
       background: linear-gradient(165deg, var(--azul-escuro) 0%, var(--azul-marca) 58%, var(--azul-medio) 100%);
       color: var(--branco);
-      padding: 18px 16px 24px;
+      padding: 12px 14px 22px;
       border-bottom-left-radius: 26px;
       border-bottom-right-radius: 26px;
       box-shadow: 0 10px 28px rgba(8, 29, 64, 0.18);
-      text-align: center;
     }
 
-    .group-avatar-hero {
-      width: 88px;
-      height: 88px;
-      margin: 0 auto 10px;
+    .top-brand {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    .brand-info {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .brand-mini-avatar {
+      width: 34px;
+      height: 34px;
       border-radius: 50%;
-      border: 3px solid var(--amarelo-marca);
+      border: 2px solid var(--amarelo-marca);
       background-color: var(--azul-escuro);
       overflow: hidden;
       display: flex;
       align-items: center;
       justify-content: center;
-      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+      flex-shrink: 0;
     }
 
-    .group-avatar-hero img {
+    .brand-mini-avatar img {
       width: 100%;
       height: 100%;
       object-fit: cover;
       display: block;
     }
 
+    .brand-name {
+      font-size: 13px;
+      font-weight: 800;
+      color: var(--branco);
+    }
+
+    .brand-name span {
+      color: var(--amarelo-marca);
+    }
+
+    .live-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      padding: 4px 9px;
+      border-radius: 999px;
+      font-size: 10px;
+      font-weight: 700;
+      color: #F1F5F9;
+      white-space: nowrap;
+    }
+
+    .live-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background-color: var(--verde-zap);
+      box-shadow: 0 0 8px var(--verde-zap);
+    }
+
+    .hero-card {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 199, 0, 0.38);
+      border-radius: 20px;
+      padding: 12px 12px 15px;
+      text-align: center;
+    }
+
     .offer-badge {
       display: inline-flex;
       align-items: center;
-      gap: 6px;
+      gap: 5px;
       background-color: var(--amarelo-marca);
       color: var(--azul-escuro);
       font-size: 11px;
@@ -99,15 +151,49 @@
       padding: 4px 12px;
       border-radius: 999px;
       margin-bottom: 10px;
+      box-shadow: 0 4px 12px rgba(255, 199, 0, 0.28);
+    }
+
+    .hero-image-box {
+      width: 100%;
+      background-color: #FFFFFF;
+      border-radius: 14px;
+      overflow: hidden;
+      margin-bottom: 12px;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.22);
+      line-height: 0;
+    }
+
+    .hero-image-box img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .hero-img-fallback {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: var(--azul-marca);
+      font-weight: 800;
+      font-size: 13px;
+      padding: 28px 12px;
+      line-height: 1.4;
+    }
+
+    .hero-img-fallback span {
+      font-size: 40px;
+      margin-bottom: 4px;
     }
 
     .hero-title {
-      font-size: clamp(21px, 5.5vw, 25px);
+      font-size: clamp(20px, 5.4vw, 24px);
       font-weight: 800;
-      line-height: 1.18;
+      line-height: 1.16;
       letter-spacing: -0.4px;
       color: var(--branco);
-      margin-bottom: 8px;
+      margin-bottom: 6px;
     }
 
     .hero-title .destaque-amarelo {
@@ -117,9 +203,9 @@
     .hero-subtitle {
       font-size: 13.5px;
       font-weight: 500;
-      line-height: 1.42;
+      line-height: 1.38;
       color: #E2E8F0;
-      margin-bottom: 14px;
+      margin-bottom: 13px;
     }
 
     .btn-cta-primary {
@@ -271,86 +357,67 @@
       transform: scale(0.98);
     }
 
-    .subgroups-list {
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-      margin-bottom: 20px;
-    }
-
-    .subgroup-card {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
+    .trust-card {
       background-color: var(--branco);
       border: 1.5px solid var(--borda-suave);
-      border-radius: 16px;
-      padding: 12px 14px;
-      text-decoration: none;
-      color: var(--azul-escuro);
-      box-shadow: 0 3px 10px rgba(15, 23, 42, 0.04);
-      transition: transform 0.16s ease, border-color 0.16s ease;
+      border-radius: 20px;
+      padding: 20px 14px;
+      text-align: center;
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.05);
+      margin-bottom: 16px;
     }
 
-    .subgroup-card:hover,
-    .subgroup-card:focus-visible {
-      border-color: var(--azul-medio);
-    }
-
-    .subgroup-card:active {
-      transform: scale(0.985);
-    }
-
-    .subgroup-left {
-      display: flex;
-      align-items: center;
-      gap: 11px;
-    }
-
-    .subgroup-avatar {
-      width: 46px;
-      height: 46px;
+    .mascot-frame {
+      width: 84px;
+      height: 84px;
+      margin: 0 auto 10px;
       border-radius: 50%;
-      border: 2px solid var(--amarelo-marca);
-      background-color: var(--azul-escuro);
+      border: 3px solid var(--amarelo-marca);
+      background: linear-gradient(145deg, var(--azul-marca), var(--azul-escuro));
       overflow: hidden;
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 20px;
-      flex-shrink: 0;
+      box-shadow: 0 6px 16px rgba(14, 52, 112, 0.2);
     }
 
-    .subgroup-avatar img {
+    .mascot-frame img {
       width: 100%;
       height: 100%;
       object-fit: cover;
       display: block;
     }
 
-    .subgroup-info strong {
-      display: block;
-      font-size: 14.5px;
+    .trust-card h3 {
+      font-size: 17px;
       font-weight: 800;
       color: var(--azul-escuro);
+      margin-bottom: 6px;
     }
 
-    .subgroup-info span {
-      display: block;
-      font-size: 12px;
+    .trust-card p {
+      font-size: 13px;
       color: var(--texto-medio);
+      line-height: 1.48;
+      margin-bottom: 12px;
     }
 
-    .subgroup-btn {
-      background-color: var(--azul-marca);
-      color: var(--branco);
-      font-size: 11.5px;
-      font-weight: 800;
-      padding: 8px 11px;
-      border-radius: 10px;
-      white-space: nowrap;
-      flex-shrink: 0;
+    .benefits-pills {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 14px;
+    }
+
+    .benefit-pill {
+      background-color: #EEF3FA;
+      color: var(--azul-marca);
+      font-size: 11px;
+      font-weight: 700;
+      padding: 5px 10px;
+      border-radius: 999px;
     }
 
     .affiliate-disclaimer {
@@ -376,6 +443,7 @@
     }
   </style>
 
+  <!-- Google Analytics 4 -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-3YPHHKSTN3"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -383,150 +451,137 @@
     gtag('js', new Date());
     gtag('config', 'G-3YPHHKSTN3');
   </script>
+
+  <!-- ESPAÇO PARA O PIXEL DO META ADS -->
 </head>
 <body>
 
   <header class="hero-section">
     <div class="container">
-      <div class="group-avatar-hero">
-        <img
-          src="foto-top.jpg"
-          alt="Foto do Grupo Top do Dia - Achados do Mestre Ofertas"
-          fetchpriority="high"
-          onerror="this.outerHTML='<span style=\'font-size:38px\'>🏆</span>'"
-        />
+      <div class="top-brand">
+        <div class="brand-info">
+          <div class="brand-mini-avatar">
+            <img src="foto-moda.jpg" alt="Foto do Grupo Moda, Beleza e Saúde" onerror="this.outerHTML='<span>💄</span>'" />
+          </div>
+          <span class="brand-name">Achados do <span>Mestre Ofertas</span></span>
+        </div>
+        <span class="live-pill"><span class="live-dot"></span>Moda, Beleza & Saúde</span>
       </div>
 
-      <div class="offer-badge">🏆 Achados do Mestre Ofertas</div>
+      <div class="hero-card">
+        <div class="offer-badge">🔥 Achados de Hoje • Estoque Limitado</div>
 
-      <h1 class="hero-title">
-        As melhores ofertas do dia direto no seu <span class="destaque-amarelo">WhatsApp!</span>
-      </h1>
-      <p class="hero-subtitle">
-        Entre no grupo <strong>Top do Dia</strong> e receba a seleção das maiores quedas de preço da Amazon e Mercado Livre.
-      </p>
+        <div class="hero-image-box">
+          <img
+            src="IMAGEM_PERFUME.jpg"
+            alt="Oferta de Moda, Beleza e Saúde - Achados do Mestre Ofertas"
+            fetchpriority="high"
+            decoding="async"
+            onerror="this.outerHTML='<div class=\'hero-img-fallback\'><span>✨🧴</span>Ofertas de Moda, Beleza e Saúde</div>'"
+          />
+        </div>
 
-      <a
-        href="https://chat.whatsapp.com/Ceovndq41uTDb9AjvFy09J"
-        target="_blank"
-        rel="noopener"
-        class="btn-cta-primary"
-        data-track="top_do_dia_topo"
-      >
-        <span class="whatsapp-icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24"><path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.758.459 3.475 1.331 4.988L2 22l5.188-1.361a9.927 9.927 0 0 0 4.843 1.258h.004c5.515 0 9.968-4.453 9.968-9.969 0-2.663-1.037-5.167-2.921-7.051A9.903 9.903 0 0 0 12.031 2zm5.821 14.274c-.246.693-1.432 1.326-1.988 1.41-.511.076-1.158.108-1.869-.118-.432-.137-.986-.32-1.696-.627-2.984-1.288-4.933-4.293-5.082-4.492-.149-.199-1.214-1.615-1.214-3.081 0-1.466.768-2.187 1.041-2.485.273-.298.596-.373.795-.373.199 0 .398.002.572.01.183.009.429-.07.671.512.248.596.844 2.061.918 2.21.075.149.124.323.025.522-.099.199-.149.323-.298.497-.149.174-.313.389-.447.522-.149.149-.304.311-.131.609.174.298.772 1.274 1.658 2.064 1.139 1.016 2.099 1.331 2.397 1.48.298.149.472.124.646-.075.174-.199.745-.869.944-1.167.199-.298.398-.248.671-.149.273.099 1.738.82 2.036.969.298.149.497.224.572.348.074.124.074.72-.172 1.413z"/></svg>
-        </span>
-        <span>Entrar no grupo Top do Dia</span>
-      </a>
+        <h1 class="hero-title">
+          Moda, Beleza e Saúde com <span class="destaque-amarelo">Super Desconto!</span>
+        </h1>
+        <p class="hero-subtitle">
+          Liberamos os links promocionais agora no grupo VIP de Moda, Beleza e Saúde. Entre grátis antes que acabe!
+        </p>
 
-      <p class="hero-benefits-line">✓ 100% Gratuito • ✓ Grupo Silencioso • ✓ Lojas Oficiais</p>
+        <a
+          href="https://chat.whatsapp.com/Frqy27bmd7o64Lvs5nlYpl"
+          target="_blank"
+          rel="noopener"
+          class="btn-cta-primary"
+          data-track="moda_topo"
+        >
+          <span class="whatsapp-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.758.459 3.475 1.331 4.988L2 22l5.188-1.361a9.927 9.927 0 0 0 4.843 1.258h.004c5.515 0 9.968-4.453 9.968-9.969 0-2.663-1.037-5.167-2.921-7.051A9.903 9.903 0 0 0 12.031 2zm5.821 14.274c-.246.693-1.432 1.326-1.988 1.41-.511.076-1.158.108-1.869-.118-.432-.137-.986-.32-1.696-.627-2.984-1.288-4.933-4.293-5.082-4.492-.149-.199-1.214-1.615-1.214-3.081 0-1.466.768-2.187 1.041-2.485.273-.298.596-.373.795-.373.199 0 .398.002.572.01.183.009.429-.07.671.512.248.596.844 2.061.918 2.21.075.149.124.323.025.522-.099.199-.149.323-.298.497-.149.174-.313.389-.447.522-.149.149-.304.311-.131.609.174.298.772 1.274 1.658 2.064 1.139 1.016 2.099 1.331 2.397 1.48.298.149.472.124.646-.075.174-.199.745-.869.944-1.167.199-.298.398-.248.671-.149.273.099 1.738.82 2.036.969.298.149.497.224.572.348.074.124.074.72-.172 1.413z"/></svg>
+          </span>
+          <span>Entrar grátis e pegar a oferta</span>
+        </a>
+
+        <p class="hero-benefits-line">✓ Perfumes, skincare, suplementos e roupas • ✓ Lojas Oficiais • ✓ 100% Gratuito</p>
+      </div>
     </div>
   </header>
 
   <main class="main-content">
     <div class="container">
 
-      <section class="prints-section" aria-label="Ofertas reais enviadas no grupo Top do Dia">
+      <section class="prints-section" aria-label="Ofertas reais enviadas no grupo de Moda, Beleza e Saúde">
         <div class="section-header">
           <h2>🔥 Veja o que já rolou no grupo</h2>
-          <p>Prints reais das ofertas enviadas recentemente</p>
+          <p>Prints reais das promoções de perfumes, beleza, saúde e moda</p>
         </div>
 
         <div class="prints-grid">
           <div class="print-frame">
             <img
-              src="print-top-1.jpg"
-              alt="Print real de oferta enviada no grupo Top do Dia"
+              src="print-moda-1.jpg"
+              alt="Print real de oferta de beleza e perfume no grupo"
               loading="lazy"
               decoding="async"
-              onerror="this.outerHTML='<div class=\'print-fallback\'><span>📲</span>Print Oferta #1<br><small>(print-top-1.jpg)</small></div>'"
+              onerror="this.outerHTML='<div class=\'print-fallback\'><span>🧴</span>Print Oferta #1<br><small>(print-moda-1.jpg)</small></div>'"
             />
           </div>
           <div class="print-frame">
             <img
-              src="print-top-2.jpg"
-              alt="Print real de cupom enviado no grupo Top do Dia"
+              src="print-moda-2.jpg"
+              alt="Print real de oferta de moda e saúde no grupo"
               loading="lazy"
               decoding="async"
-              onerror="this.outerHTML='<div class=\'print-fallback\'><span>🏷️</span>Print Oferta #2<br><small>(print-top-2.jpg)</small></div>'"
+              onerror="this.outerHTML='<div class=\'print-fallback\'><span>👠</span>Print Oferta #2<br><small>(print-moda-2.jpg)</small></div>'"
             />
           </div>
         </div>
 
         <a
-          href="https://chat.whatsapp.com/Ceovndq41uTDb9AjvFy09J"
+          href="https://chat.whatsapp.com/Frqy27bmd7o64Lvs5nlYpl"
           target="_blank"
           rel="noopener"
           class="btn-cta-secondary"
-          data-track="top_do_dia_prints"
+          data-track="moda_prints"
         >
           <span>Quero receber ofertas assim no WhatsApp →</span>
         </a>
       </section>
 
-      <div class="section-header">
-        <h2>Ou escolha um grupo específico</h2>
-        <p>Receba alertas só do que você mais gosta</p>
-      </div>
+      <section class="trust-card" aria-label="Sobre o grupo de Moda, Beleza e Saúde">
+        <div class="mascot-frame">
+          <img
+            src="foto-moda.jpg"
+            alt="Foto do Grupo Moda, Beleza e Saúde"
+            loading="lazy"
+            decoding="async"
+            onerror="this.outerHTML='<span style=\'font-size:36px\'>💄</span>'"
+          />
+        </div>
 
-      <div class="subgroups-list">
+        <h3>Achados reais selecionados pelo Mestre</h3>
+        <p>
+          Todos os dias o <strong>Mestre da Pechincha</strong> garimpa quedas de preço e cupons verificados de <strong>perfumes, skincare, suplementos, roupas e calçados</strong> na Amazon e no Mercado Livre.
+        </p>
+
+        <div class="benefits-pills">
+          <span class="benefit-pill">✓ Amazon Oficial</span>
+          <span class="benefit-pill">✓ Mercado Livre</span>
+          <span class="benefit-pill">✓ Grupo Silencioso (só ofertas)</span>
+        </div>
+
         <a
           href="https://chat.whatsapp.com/Frqy27bmd7o64Lvs5nlYpl"
           target="_blank"
           rel="noopener"
-          class="subgroup-card"
-          data-track="home_sub_moda"
+          class="btn-cta-primary"
+          data-track="moda_rodape"
         >
-          <div class="subgroup-left">
-            <div class="subgroup-avatar">
-              <img src="foto-moda.jpg" alt="Grupo Moda e Perfumes" loading="lazy" onerror="this.outerHTML='💄'" />
-            </div>
-            <div class="subgroup-info">
-              <strong>Moda e Perfumes</strong>
-              <span>Perfumes, roupas, sapatos e beleza</span>
-            </div>
-          </div>
-          <span class="subgroup-btn">Entrar →</span>
+          <span class="whatsapp-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.758.459 3.475 1.331 4.988L2 22l5.188-1.361a9.927 9.927 0 0 0 4.843 1.258h.004c5.515 0 9.968-4.453 9.968-9.969 0-2.663-1.037-5.167-2.921-7.051A9.903 9.903 0 0 0 12.031 2zm5.821 14.274c-.246.693-1.432 1.326-1.988 1.41-.511.076-1.158.108-1.869-.118-.432-.137-.986-.32-1.696-.627-2.984-1.288-4.933-4.293-5.082-4.492-.149-.199-1.214-1.615-1.214-3.081 0-1.466.768-2.187 1.041-2.485.273-.298.596-.373.795-.373.199 0 .398.002.572.01.183.009.429-.07.671.512.248.596.844 2.061.918 2.21.075.149.124.323.025.522-.099.199-.149.323-.298.497-.149.174-.313.389-.447.522-.149.149-.304.311-.131.609.174.298.772 1.274 1.658 2.064 1.139 1.016 2.099 1.331 2.397 1.48.298.149.472.124.646-.075.174-.199.745-.869.944-1.167.199-.298.398-.248.671-.149.273.099 1.738.82 2.036.969.298.149.497.224.572.348.074.124.074.72-.172 1.413z"/></svg>
+          </span>
+          <span>Quero entrar no grupo VIP grátis</span>
         </a>
-
-        <a
-          href="https://chat.whatsapp.com/CWnTR5UPciiDF2AG5G9phr"
-          target="_blank"
-          rel="noopener"
-          class="subgroup-card"
-          data-track="home_sub_casa"
-        >
-          <div class="subgroup-left">
-            <div class="subgroup-avatar">
-              <img src="foto-casa.jpg" alt="Grupo Casa e Cozinha" loading="lazy" onerror="this.outerHTML='🏠'" />
-            </div>
-            <div class="subgroup-info">
-              <strong>Casa e Cozinha</strong>
-              <span>Panelas, facas, copos e utilidades</span>
-            </div>
-          </div>
-          <span class="subgroup-btn">Entrar →</span>
-        </a>
-
-        <a
-          href="https://chat.whatsapp.com/JuCVuaVCjak6rQN6pIpIJU"
-          target="_blank"
-          rel="noopener"
-          class="subgroup-card"
-          data-track="home_sub_tech"
-        >
-          <div class="subgroup-left">
-            <div class="subgroup-avatar">
-              <img src="foto-tech.jpg" alt="Grupo Tech e Ferramentas" loading="lazy" onerror="this.outerHTML='🎮'" />
-            </div>
-            <div class="subgroup-info">
-              <strong>Tech e Ferramentas</strong>
-              <span>Teclados gamer, fones e furadeiras</span>
-            </div>
-          </div>
-          <span class="subgroup-btn">Entrar →</span>
-        </a>
-      </div>
+      </section>
 
       <aside class="affiliate-disclaimer">
         <strong>Aviso de Transparência:</strong> Como associados da Amazon e afiliados do Mercado Livre, podemos receber comissão por compras qualificadas feitas através dos links divulgados nos grupos, sem custo adicional para você. Os preços e estoques são definidos pelas lojas oficiais e podem mudar a qualquer momento.
@@ -546,7 +601,7 @@
           gtag('event', 'click_whatsapp', { event_category: 'conversao', event_label: origem });
         }
         if (typeof fbq === 'function') {
-          fbq('track', 'Lead', { content_name: origem, content_category: 'Top_do_Dia' });
+          fbq('track', 'Lead', { content_name: origem, content_category: 'Moda_Beleza_Saude' });
         }
       });
     });
